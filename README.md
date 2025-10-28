@@ -1,0 +1,2 @@
+# lintangfortofolio
+tugas uts
